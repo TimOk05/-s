@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Preview concept: HTML contains noindex, nofollow.
+# Crawling stays allowed so crawlers can see the noindex directive.
